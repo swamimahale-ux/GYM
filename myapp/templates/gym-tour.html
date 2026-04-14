@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Gym Tour{% endblock %}
+
+{% block content %}
+
+<section class="gym-tour-grid">
+
+  <!-- Center -->
+  <div class="photo photo-1">
+    <img src="{% static 'images/gym1.jpg' %}">
+  </div>
+
+  <!-- Left -->
+  <div class="photo photo-2">
+    <img src="{% static 'images/gym2.jpg' %}">
+  </div>
+
+  <div class="photo photo-3">
+    <img src="{% static 'images/gym3.jpg' %}">
+  </div>
+
+  <div class="photo photo-4">
+    <img src="{% static 'images/gym4.jpg' %}">
+  </div>
+
+  <div class="photo photo-5">
+    <img src="{% static 'images/gym5.jpg' %}">
+  </div>
+
+  <!-- Right -->
+  <div class="photo photo-6">
+    <img src="{% static 'images/gym6.jpg' %}">
+  </div>
+
+  <div class="photo photo-7">
+    <img src="{% static 'images/gym7.JPG' %}">
+  </div>
+
+  <div class="photo photo-8">
+    <img src="{% static 'images/gym8.jpg' %}">
+  </div>
+
+  <!-- Bottom -->
+  <div class="photo photo-9">
+    <img src="{% static 'images/gym9.jpg' %}">
+  </div>
+
+  <div class="photo photo-10">
+    <img src="{% static 'images/gym10.jpg' %}">
+  </div>
+
+</section>
+
+<!-- IMAGE PREVIEW -->
+<div id="imagePreview" class="image-preview">
+  <img id="previewImg" src="">
+</div>
+
+<!-- JS -->
+<script src="{% static 'js/gym-tour.js' %}"></script>
+
+{% endblock %}

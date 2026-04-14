@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{% block title %}GOAT Fitness{% endblock %}</title>
+
+  <link rel="stylesheet" href="{% static 'css/style.css' %}?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <div class="container header-inner">
+
+    <h1 class="logo">GOAT <span>FITNESS</span></h1>
+
+    <nav>
+      <div style="display:flex; gap:25px; align-items:center;">
+
+        <!-- LEFT LINKS -->
+        <div style="display:flex; gap:20px;">
+          <a href="{% url 'home' %}">Home</a>
+          <a href="{% url 'about' %}">About</a>
+          <a href="{% url 'programs' %}">Programs</a>
+          <a href="{% url 'pricing' %}">Pricing</a>
+          <a href="{% url 'gym' %}">Gym Tour</a>
+          <a href="{% url 'dashboard' %}">Dashboard</a>
+        </div>
+
+        <!-- RIGHT BUTTONS -->
+        <div style="display:flex; gap:10px; align-items:center;">
+
+  {% if user.is_authenticated %}
+    <span style="color:white;">Welcome, {{ user.username }}</span>
+    <a href="{% url 'logout' %}" class="btn">Logout</a>
+  {% else %}
+    <a href="{% url 'login' %}" class="btn">Login</a>
+    <a href="{% url 'signup' %}" class="btn">Signup</a>
+  {% endif %}
+
+</div>
+
+      </div>
+    </nav>
+
+  </div>
+</header>
+
+{% block content %}
+{% endblock %}
+
+<footer>
+  <p>© 2026 GOAT Fitness. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

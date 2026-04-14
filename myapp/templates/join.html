@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="auth-container">
+
+  <div class="auth-card">
+    <h2>Join Program</h2>
+    <p>Select your <span>GOAT Fitness</span> plan</p>
+
+    <form method="POST">
+      {% csrf_token %}
+
+      <select name="plan" required>
+        <option value="">Select Plan</option>
+        <option value="Basic">Basic</option>
+        <option value="Pro">Pro</option>
+        <option value="Elite">Elite</option>
+      </select>
+
+      <select name="duration" required>
+        <option value="">Select Duration</option>
+        <option value="1 Month">1 Month</option>
+        <option value="3 Months">3 Months</option>
+        <option value="6 Months">6 Months</option>
+      </select>
+
+      <button type="submit" class="btn">Join Now</button>
+    </form>
+
+  </div>
+
+</div>
+
+{% endblock %}

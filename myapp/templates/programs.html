@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Programs{% endblock %}
+
+{% block content %}
+
+<section class="programs-section">
+  <div class="programs-intro">
+    <h1>Training Programs</h1>
+    <p>
+      Structured programs designed for strength, endurance, fat loss,
+      and long-term performance — guided by professionals.
+    </p>
+  </div>
+
+  <div class="programs-grid">
+
+    <div class="program-card">
+      <img src="{% static 'images/strength.jpg' %}" alt="Strength Training">
+      <h3>Strength Training</h3>
+      <p>Build raw strength using compound lifts and progressive overload.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="{% static 'images/weightloss.jpg' %}" alt="Weight Loss">
+      <h3>Weight Loss</h3>
+      <p>Fat-burning workouts focused on calorie deficit and consistency.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="{% static 'images/muscle.jpg' %}" alt="Muscle Building">
+      <h3>Muscle Building</h3>
+      <p>Hypertrophy-based training to increase muscle mass effectively.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="{% static 'images/hiit.jpg' %}" alt="HIIT Training">
+      <h3>HIIT Conditioning</h3>
+      <p>High-intensity interval training to boost stamina and metabolism.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="{% static 'images/functional.jpg' %}" alt="Functional Training">
+      <h3>Functional Training</h3>
+      <p>Improve mobility, balance, and real-world strength patterns.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="{% static 'images/personal.jpg' %}" alt="Personal Training">
+      <h3>Personal Training</h3>
+      <p>One-on-one coaching tailored to your goals and body type.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="{% static 'images/cross.jpg' %}" alt="Cross Training">
+      <h3>Cross Training</h3>
+      <p>Varied workouts combining strength, cardio, and endurance.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="{% static 'images/mobility.jpg' %}" alt="Mobility & Recovery">
+      <h3>Mobility & Recovery</h3>
+      <p>Stretching and recovery sessions to prevent injuries.</p>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

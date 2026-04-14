@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+  <div class="container hero-content">
+    <h2>UNLEASH THE <span>GOAT</span> IN YOU</h2>
+    <p>Train harder. Get stronger. Become unstoppable.</p>
+    <a href="{% url 'gym' %}" class="btn">Gym Tour</a>
+  </div>
+</section>
+
+<section class="features">
+  <div class="container features-grid">
+    <div class="card">💪 Strength Training</div>
+    <div class="card">🔥 HIIT Workouts</div>
+    <div class="card">🏃 Cardio Zone</div>
+  </div>
+</section>
+
+<script src="{% static 'js/script.js' %}"></script>
+<script src="{% static 'js/slider.js' %}"></script>
+
+{% endblock %}

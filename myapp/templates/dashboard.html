@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="dashboard-wrapper">
+
+  <div class="dashboard-container">
+
+    <!-- HERO -->
+    <div class="dashboard-hero">
+      <h1 class="welcome-text">Welcome, {{ user.username }}</h1>
+      <p>Unleash your potential 💪</p>
+    </div>
+
+    <!-- CARDS -->
+    <div class="dashboard-cards">
+
+      <div class="dash-card">
+        <h3>🏋️ Your Plan</h3>
+       <p>
+  {% if membership %}
+    {{ membership.plan }} ({{ membership.duration }})
+  {% else %}
+    Not selected yet
+  {% endif %}
+</p>
+      </div>
+
+      <div class="dash-card">
+        <h3>📅 Member Since</h3>
+        <p>{{ user.date_joined|date:"M d, Y" }}</p>
+      </div>
+
+      <div class="dash-card">
+        <h3>⚡ Status</h3>
+        <p class="active">Active</p>
+      </div>
+
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="dashboard-actions">
+      <a href="{% url 'join' %}" class="btn">Join Program</a>
+      <a href="{% url 'programs' %}" class="btn-outline">Explore Programs</a>
+    </div>
+
+  </div>
+
+</div>
+
+{% endblock %}

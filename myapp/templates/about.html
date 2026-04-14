@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+
+
+<h2 class="tagline">Train Hard. Stay Consistent. Become the GOAT.</h2>
+
+<section class="about-section">
+  <div class="about-grid">
+
+    <!-- LEFT: CONTENT -->
+    <div class="about-content">
+      <h1>About GOAT Fitness</h1>
+
+      <p>
+        GOAT Fitness is built for those who refuse to settle for average. We believe
+        fitness is not just about lifting weights — it’s about discipline, confidence,
+        and consistency.
+      </p>
+
+      <p>
+        Our facility is equipped with modern, high-performance training equipment and
+        designed for both beginners and serious athletes. Every program is built to
+        deliver real, sustainable results.
+      </p>
+
+      <p>
+        This is more than a gym. It’s a mindset. A community that shows up every day
+        to become stronger than yesterday.
+      </p>
+    </div>
+
+    <!-- RIGHT: LOCATION CARD -->
+    <div class="about-location">
+      <a
+        href="https://maps.app.goo.gl/9dRBwTEALF9iFSMc6"
+        target="_blank"
+        class="map-card"
+      >
+        <div class="map-card-image">
+          <img src="{% static 'images/gym01.jpg' %}">
+        </div>
+
+        <div class="map-card-content">
+          <h4>GOAT Fitness</h4>
+          <p>
+            Second Floor, Vishal Point Building<br />
+            Gangapur Road, Nashik
+          </p>
+          <span class="map-card-link">View on Google Maps</span>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+{% endblock %}

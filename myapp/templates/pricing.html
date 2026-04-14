@@ -1,0 +1,128 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Pricing{% endblock %}
+
+{% block content %}
+
+<!-- PRICING SECTION -->
+<section class="pricing-section">
+
+  <!-- INTRO -->
+  <div class="pricing-intro">
+    <h1>Choose the plan that fits your grind</h1>
+    <p>
+      No contracts. No hidden charges. Just structured training,
+      premium equipment, and real results — on your terms.
+    </p>
+  </div>
+
+  <!-- PLANS -->
+  <div class="pricing-plans">
+
+    <!-- BASIC -->
+    <div class="plan-card">
+      <h3>Basic</h3>
+      <p class="price">₹999<span>/month</span></p>
+
+      <ul>
+        <li>✔ Gym Access</li>
+        <li>✔ Strength & Cardio Equipment</li>
+        <li>✔ Locker Facility</li>
+        <li>✖ Personal Training</li>
+        <li>✖ Diet Guidance</li>
+      </ul>
+    </div>
+
+    <!-- PRO -->
+    <div class="plan-card featured">
+      <h3>Pro</h3>
+      <p class="price">₹1499<span>/month</span></p>
+
+      <ul>
+        <li>✔ Everything in Basic</li>
+        <li>✔ Trainer Assistance</li>
+        <li>✔ Workout Guidance</li>
+        <li>✔ Monthly Progress Tracking</li>
+        <li>✖ Customized Diet Plan</li>
+      </ul>
+    </div>
+
+    <!-- ELITE -->
+    <div class="plan-card">
+      <h3>Elite</h3>
+      <p class="price">₹2499<span>/month</span></p>
+
+      <ul>
+        <li>✔ Full Gym Access</li>
+        <li>✔ Personal Training</li>
+        <li>✔ Customized Diet Plan</li>
+        <li>✔ Body Composition Tracking</li>
+        <li>✔ Priority Support</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- BUTTON SECTION -->
+  <section style="text-align:center; padding: 80px 20px;">
+    <a href="{% url 'about' %}" class="btn">
+      Know More At Our Gym →
+    </a>
+  </section>
+
+</section>
+
+<!-- ADDONS -->
+<section class="addons-section">
+  <div class="addons-intro">
+    <h2>Enhance your training</h2>
+    <p>
+      Optional services designed to support recovery, mobility,
+      and long-term performance.
+    </p>
+  </div>
+
+  <div class="addons-grid">
+    <div class="addon-card">
+      <h4>Trial Session</h4>
+      <span>₹199</span>
+    </div>
+
+    <div class="addon-card">
+      <h4>Steam Therapy</h4>
+      <span>₹299 / session</span>
+    </div>
+
+    <div class="addon-card">
+      <h4>Professional Stretching</h4>
+      <span>₹399</span>
+    </div>
+
+    <div class="addon-card">
+      <h4>Personalized Diet Plan</h4>
+      <span>₹999</span>
+    </div>
+  </div>
+</section>
+
+<!-- TOOL CARD -->
+<section class="tool-section">
+  <div class="tool-card">
+    <h3>Calorie Tracker</h3>
+    <p>
+      Monitor daily calories, workouts, and progress using our
+      open-source calorie tracking tool.
+    </p>
+
+    <a
+      href="https://swamimahale-ux.github.io/calories/"
+      target="_blank"
+      class="tool-link"
+    >
+      Track Your Calories →
+    </a>
+  </div>
+</section>
+
+{% endblock %}

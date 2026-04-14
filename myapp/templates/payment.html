@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="auth-container">
+
+  <div class="auth-card">
+    <h2>Complete Payment</h2>
+
+    <p>Plan: <strong>{{ plan }}</strong></p>
+    <p>Duration: <strong>{{ duration }}</strong></p>
+
+    <!-- 🔥 PRICE DISPLAY -->
+    <h3 class="price">₹{{ price }}</h3>
+
+    <form method="POST">
+      {% csrf_token %}
+
+      <div class="payment-methods">
+        <label><input type="radio" name="method" required> UPI</label>
+        <label><input type="radio" name="method"> Card</label>
+        <label><input type="radio" name="method"> Net Banking</label>
+      </div>
+
+      <button type="submit" class="btn">Pay Now</button>
+    </form>
+
+  </div>
+
+</div>
+
+{% endblock %}
